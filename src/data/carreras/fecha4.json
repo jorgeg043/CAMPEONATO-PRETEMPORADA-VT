@@ -1,0 +1,234 @@
+{
+  "numeroFecha": 4,
+  "tiempoTotalCarrera": "0:23:27.511",
+  "polePosition": {
+    "pilotoId": "piloto-10",
+    "tiempoQualy": "1:46.270"
+  },
+  "vueltaRapida": {
+    "pilotoId": "piloto-10",
+    "tiempoVuelta": "1:47.181"
+  },
+  "posiciones": [
+    {
+      "pilotoId": "piloto-1",
+      "posicion": 20,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 0,
+      "cambioAleron": false,
+      "compuestosUsados": ["N/A"],
+      "advertencias": 0,
+      "penalizaciones": "No corrió"
+    },
+    {
+      "pilotoId": "piloto-2",
+      "posicion": 19,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 0,
+      "cambioAleron": false,
+      "compuestosUsados": ["N/A"],
+      "advertencias": 0,
+      "penalizaciones": "No corrió"
+    },
+    {
+      "pilotoId": "piloto-3",
+      "posicion": 18,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 0,
+      "cambioAleron": false,
+      "compuestosUsados": [""],
+      "advertencias": 0,
+      "penalizaciones": "No corrió"
+    },
+    {
+      "pilotoId": "piloto-4",
+      "posicion": 5,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 2,
+      "cambioAleron": true,
+      "compuestosUsados": ["Soft", "Medium", "Intermedios"],
+      "advertencias": 4,
+      "penalizaciones": "Colisión con Saiko, exceder límite de pista, cruzar línea de pit"
+    },
+    {
+      "pilotoId": "piloto-5",
+      "posicion": 8,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 2,
+      "cambioAleron": false,
+      "compuestosUsados": ["Soft", "Wet", "Intermedios"],
+      "advertencias": 4,
+      "penalizaciones": "Exceder límite de pista, acelerar en pit  +10s, penalización no cumplida +10s"
+    },
+    {
+      "pilotoId": "piloto-6",
+      "posicion": 7,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 4,
+      "cambioAleron": false,
+      "compuestosUsados": ["Soft", "Medium", "Medium", "Medium", "Intermedios"],
+      "advertencias": 3,
+      "penalizaciones": "Exceder límite de pista, cruzar línea de pit"
+    },
+    {
+      "pilotoId": "piloto-7",
+      "posicion": 17,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 0,
+      "cambioAleron": false,
+      "compuestosUsados": ["N/A"],
+      "advertencias": 0,
+      "penalizaciones": "No corrió"
+    },
+    {
+      "pilotoId": "piloto-8",
+      "posicion": 1,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 1,
+      "cambioAleron": false,
+      "compuestosUsados": ["Soft", "Intermedios"],
+      "advertencias": 2,
+      "penalizaciones": "Exceder límite de pista"
+    },
+    {
+      "pilotoId": "piloto-9",
+      "posicion": 9,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 3,
+      "cambioAleron": true,
+      "compuestosUsados": ["Soft", "Medium", "Intermedios", "Intermedios"],
+      "advertencias": 5,
+      "penalizaciones": "Exceder límite de pista +3s, acelerar en pit +10s"
+    },
+    {
+      "pilotoId": "piloto-10",
+      "posicion": 10,
+      "dnf": true,
+      "motivoDnf": "Vuelta 11",
+      "paradasBoxes": 1,
+      "cambioAleron": false,
+      "compuestosUsados": ["Soft", "Intermedios"],
+      "advertencias": 2,
+      "penalizaciones": "Cruzar línea de pit, saltarse la curva, DNF V11"
+    },
+    {
+      "pilotoId": "piloto-11",
+      "posicion": 16,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 0,
+      "cambioAleron": false,
+      "compuestosUsados": ["N/A"],
+      "advertencias": 0,
+      "penalizaciones": "No corrió"
+    },
+    {
+      "pilotoId": "piloto-12",
+      "posicion": 2,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 1,
+      "cambioAleron": false,
+      "compuestosUsados": ["Medium", "Intermedios"],
+      "advertencias": 7,
+      "penalizaciones": "Exceder límite de pista +6s, colisión con Fer, saltarse la curva"
+    },
+    {
+      "pilotoId": "piloto-13",
+      "posicion": 15,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 0,
+      "cambioAleron": false,
+      "compuestosUsados": ["N/A"],
+      "advertencias": 0,
+      "penalizaciones": "No corrió"
+    },
+    {
+      "pilotoId": "piloto-14",
+      "posicion": 11,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 0,
+      "cambioAleron": false,
+      "compuestosUsados": ["N/A"],
+      "advertencias": 0,
+      "penalizaciones": "No corrió, solo qualy"
+    },
+    {
+      "pilotoId": "piloto-15",
+      "posicion": 14,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 0,
+      "cambioAleron": false,
+      "compuestosUsados": ["N/A"],
+      "advertencias": 0,
+      "penalizaciones": "No corrió"
+    },
+    {
+      "pilotoId": "piloto-16",
+      "posicion": 4,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 3,
+      "cambioAleron": true,
+      "compuestosUsados": ["Soft", "Medium", "Medium", "Intermedios"],
+      "advertencias": 3,
+      "penalizaciones": "Colisión con Fer, exceder límite de pista"
+    },
+    {
+      "pilotoId": "piloto-17",
+      "posicion": 3,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 2,
+      "cambioAleron": false,
+      "compuestosUsados": ["Soft", "Medium", "Intermedios"],
+      "advertencias": 0,
+      "penalizaciones": ""
+    },
+    {
+      "pilotoId": "piloto-18",
+      "posicion": 13,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 0,
+      "cambioAleron": false,
+      "compuestosUsados": ["N/A"],
+      "advertencias": 0,
+      "penalizaciones": "No corrió"
+    },
+    {
+      "pilotoId": "piloto-19",
+      "posicion": 6,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 1,
+      "cambioAleron": false,
+      "compuestosUsados": ["Soft", "Intermedios"],
+      "advertencias": 6,
+      "penalizaciones": "Exceder límite de pista +3s, saltarse la curva +10s, penalización no cumplida +10s"
+    },
+    {
+      "pilotoId": "piloto-20",
+      "posicion": 12,
+      "dnf": false,
+      "motivoDnf": "Paredon",
+      "paradasBoxes": 0,
+      "cambioAleron": false,
+      "compuestosUsados": ["N/A"],
+      "advertencias": 0,
+      "penalizaciones": "No corrió"
+    }
+  ]
+}
