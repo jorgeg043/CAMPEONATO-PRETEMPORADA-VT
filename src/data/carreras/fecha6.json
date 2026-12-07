@@ -1,0 +1,234 @@
+{
+  "numeroFecha": 6,
+  "tiempoTotalCarrera": "0:42:53.645",
+  "polePosition": {
+    "pilotoId": "piloto-10",
+    "tiempoQualy": "1:19.885"
+  },
+  "vueltaRapida": {
+    "pilotoId": "piloto-8",
+    "tiempoVuelta": "1:22.295"
+  },
+  "posiciones": [
+    {
+      "pilotoId": "piloto-1",
+      "posicion": 10,
+      "dnf": true,
+      "motivoDnf": "V8",
+      "paradasBoxes": 1,
+      "cambioAleron": false,
+      "compuestosUsados": ["Medium", "Medium"],
+      "advertencias": 5,
+      "penalizaciones": "Exceder límite de pista +3s, saltarse la curva +10s, DNF V8"
+    },
+    {
+      "pilotoId": "piloto-2",
+      "posicion": 20,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 0,
+      "cambioAleron": false,
+      "compuestosUsados": ["N/A"],
+      "advertencias": 0,
+      "penalizaciones": "No corrió"
+    },
+    {
+      "pilotoId": "piloto-3",
+      "posicion": 19,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 0,
+      "cambioAleron": false,
+      "compuestosUsados": [""],
+      "advertencias": 0,
+      "penalizaciones": "No corrió"
+    },
+    {
+      "pilotoId": "piloto-4",
+      "posicion": 9,
+      "dnf": true,
+      "motivoDnf": "Vuelta 22",
+      "paradasBoxes": 2,
+      "cambioAleron": true,
+      "compuestosUsados": ["Hard","Medium", "Soft"],
+      "advertencias": 5,
+      "penalizaciones": "Exceder límite de pista, cruzar línea de pit, acelerar en pit +10s, saltarse la curva +3s, DNF V22"
+    },
+    {
+      "pilotoId": "piloto-5",
+      "posicion": 6,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 2,
+      "cambioAleron": false,
+      "compuestosUsados": ["Hard", "Hard", "Soft"],
+      "advertencias": 7,
+      "penalizaciones": "Saltarse la curva +3s, Colisión con Nico, exceder límite de pista +3s, colisión con Panchito"
+    },
+    {
+      "pilotoId": "piloto-6",
+      "posicion": 18,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 0,
+      "cambioAleron": false,
+      "compuestosUsados": ["N/A"],
+      "advertencias": 0,
+      "penalizaciones": "No corrió"
+    },
+    {
+      "pilotoId": "piloto-7",
+      "posicion": 5,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 4,
+      "cambioAleron": true,
+      "compuestosUsados": ["Hard", "Medium", "Medium", "Medium", "Soft"],
+      "advertencias": 3,
+      "penalizaciones": "Colisión con Nico, exceder límite de pista"
+    },
+    {
+      "pilotoId": "piloto-8",
+      "posicion": 11,
+      "dnf": true,
+      "motivoDnf": "V22",
+      "paradasBoxes": 2,
+      "cambioAleron": false,
+      "compuestosUsados": ["Medium", "Hard", "Soft"],
+      "advertencias": 10,
+      "penalizaciones": "Exceder límite de pista +3s, colisión con Fer, acelerar en pit +10s, saltarse la curva +20s, colisión con Fer, DNF V22"
+    },
+    {
+      "pilotoId": "piloto-9",
+      "posicion": 8,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 5,
+      "cambioAleron": true,
+      "compuestosUsados": ["Medium", "Medium", "Hard", "Medium", "Hard", "Medium"],
+      "advertencias": 4,
+      "penalizaciones": "Colisión con Simon,exceder límite de pista +3s,"
+    },
+    {
+      "pilotoId": "piloto-10",
+      "posicion": 1,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 2,
+      "cambioAleron": false,
+      "compuestosUsados": ["Medium", "Hard", "Medium"],
+      "advertencias": 1,
+      "penalizaciones": "Exceder límite de pista"
+    },
+    {
+      "pilotoId": "piloto-11",
+      "posicion": 3,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 2,
+      "cambioAleron": false,
+      "compuestosUsados": ["Medium", "Hard", "Soft"],
+      "advertencias": 7,
+      "penalizaciones": "Saltarse la curva +10s, exceder límite de pista +3s, acelerar en pit +10s, cruzar línea de pit"
+    },
+    {
+      "pilotoId": "piloto-12",
+      "posicion": 17,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 0,
+      "cambioAleron": false,
+      "compuestosUsados": ["N/A"],
+      "advertencias": 0,
+      "penalizaciones": "No corrió"
+    },
+    {
+      "pilotoId": "piloto-13",
+      "posicion": 16,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 0,
+      "cambioAleron": false,
+      "compuestosUsados": ["N/A"],
+      "advertencias": 0,
+      "penalizaciones": "No corrió"
+    },
+    {
+      "pilotoId": "piloto-14",
+      "posicion": 15,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 0,
+      "cambioAleron": false,
+      "compuestosUsados": ["N/A"],
+      "advertencias": 0,
+      "penalizaciones": "No corrió"
+    },
+    {
+      "pilotoId": "piloto-15",
+      "posicion": 14,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 0,
+      "cambioAleron": false,
+      "compuestosUsados": ["N/A"],
+      "advertencias": 0,
+      "penalizaciones": "No corrió"
+    },
+    {
+      "pilotoId": "piloto-16",
+      "posicion": 2,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 2,
+      "cambioAleron": false,
+      "compuestosUsados": ["Medium", "Hard", "Medium"],
+      "advertencias": 1,
+      "penalizaciones": "Exceder límite de pista"
+    },
+    {
+      "pilotoId": "piloto-17",
+      "posicion": 7,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 2,
+      "cambioAleron": true,
+      "compuestosUsados": ["Soft", "Medium", "Hard"],
+      "advertencias": 9,
+      "penalizaciones": "Colisión con Simon, saltarse la curva +10s, exceder límite de pista +3s, cruzar línea de pit +10s"
+    },
+    {
+      "pilotoId": "piloto-18",
+      "posicion": 4,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 1,
+      "cambioAleron": false,
+      "compuestosUsados": ["Medium", "Hard"],
+      "advertencias": 3,
+      "penalizaciones": "Exceder límite de pista, saltarse la curva +3s"
+    },
+    {
+      "pilotoId": "piloto-19",
+      "posicion": 13,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 0,
+      "cambioAleron": false,
+      "compuestosUsados": ["N/A"],
+      "advertencias": 0,
+      "penalizaciones": "No corrió"
+    },
+    {
+      "pilotoId": "piloto-20",
+      "posicion": 12,
+      "dnf": false,
+      "motivoDnf": "",
+      "paradasBoxes": 0,
+      "cambioAleron": false,
+      "compuestosUsados": ["N/A"],
+      "advertencias": 0,
+      "penalizaciones": "No corrió"
+    }
+  ]
+}

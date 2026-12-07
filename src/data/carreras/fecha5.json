@@ -223,7 +223,7 @@
       "pilotoId": "piloto-20",
       "posicion": 12,
       "dnf": false,
-      "motivoDnf": "Paredon",
+      "motivoDnf": "",
       "paradasBoxes": 0,
       "cambioAleron": false,
       "compuestosUsados": ["N/A"],
